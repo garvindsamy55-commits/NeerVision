@@ -1,6 +1,13 @@
 # NEERVISION (நீர் + VISION)
 
 > **See the Flood. Measure the Risk. Find the Safer Way.**
+> An AI-powered urban flood intelligence and vehicle-aware navigation platform built with React, TypeScript, Tailwind CSS, Leaflet, and Recharts.
+
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-GITHUB_PAGES-00C9A7?style=for-the-badge)](https://garvindsamy55-commits.github.io/NeerVision/)
+[![React](https://img.shields.io/badge/REACT-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TYPESCRIPT-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/TAILWIND_CSS-V4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Leaflet](https://img.shields.io/badge/LEAFLET-MAPS-199900?style=for-the-badge&logo=leaflet&logoColor=white)](https://leafletjs.com/)
 
 **NEERVISION** is an AI-powered urban flood intelligence and vehicle-aware navigation platform. It transforms citizen-submitted street photographs into approximate street-level flood-depth intelligence, validates incoming reports, aggregates them into geospatial flood grids, and recommends safer routes tailored to vehicle-specific water-depth tolerances.
 
