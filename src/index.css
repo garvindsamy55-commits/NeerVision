@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --nv-bg-primary: #07111F;
+    --nv-bg-surface: #101D2D;
+    --nv-bg-elevated: #152538;
+    --nv-accent-cyan: #20D9F2;
+    --nv-accent-orange: #FF9F43;
+    --nv-accent-red: #FF4D5A;
+    --nv-accent-green: #27D7A0;
+    --nv-accent-yellow: #FACC15;
+    --nv-accent-gray: #64748B;
+  }
+
+  body {
+    font-family: 'Inter', 'Noto Sans Tamil', system-ui, -apple-system, sans-serif;
+    background-color: #07111F;
+    color: #F0F6FC;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Manrope', 'Noto Sans Tamil', system-ui, sans-serif;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #07111F;
+}
+::-webkit-scrollbar-thumb {
+  background: #1E324A;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #20D9F2;
+}
+
+/* Glassmorphism & Palantir-style Panels */
+.nv-panel {
+  background: rgba(16, 29, 45, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(32, 217, 242, 0.14);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+.nv-panel-subtle {
+  background: rgba(16, 29, 45, 0.65);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+/* Leaflet Dark Theme Overrides */
+.leaflet-container {
+  background: #07111F !important;
+  font-family: 'Inter', 'Noto Sans Tamil', sans-serif !important;
+}
+.leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(92%) saturate(80%);
+}
+.leaflet-control-attribution {
+  background: rgba(7, 17, 31, 0.75) !important;
+  color: #94A3B8 !important;
+  font-size: 10px !important;
+}
+.leaflet-control-attribution a {
+  color: #20D9F2 !important;
+}
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  background: #101D2D !important;
+  color: #F0F6FC !important;
+  border: 1px solid rgba(32, 217, 242, 0.25);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5) !important;
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.9); opacity: 0.8; }
+  70% { transform: scale(1.6); opacity: 0; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2.4s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
